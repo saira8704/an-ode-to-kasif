@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100e0c">
+<title>An Ode to Kasif</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root{--bg:#100e0c;--panel:#191510;--gold:#c6a66b;--pale:#e8ddc8;--muted:#aa987d;--line:#51402b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--pale);font-family:'Cormorant Garamond',serif;text-align:center;line-height:1.6}
+button{font:inherit;cursor:pointer}
+section{padding:76px 20px;border-bottom:1px solid #30271c}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(42px,9vw,76px);color:var(--gold);line-height:1.08;margin:18px 0}
+h2{font-size:clamp(30px,6vw,44px);color:var(--gold);margin:12px 0 22px}
+p{font-size:20px}
+.kicker{font:11px Arial,sans-serif;letter-spacing:4px;color:var(--muted);text-transform:uppercase}
+.gold{color:var(--gold)}
+.italic{font-style:italic}
+.rule{color:var(--gold);font-size:24px;margin:22px}
+.btn{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:12px 25px;margin-top:24px;transition:.25s}
+.btn:hover,.btn:focus{background:var(--gold);color:var(--bg)}
+#entrance{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(ellipse at center,#332719 0%,#100e0c 68%);padding:30px 20px}
+.crown{font-size:52px;color:var(--gold)}
+#site{display:none}
+nav{position:sticky;top:0;z-index:5;background:#100e0cf2;border-bottom:1px solid var(--line);padding:12px 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:16px}
+nav a:hover{color:var(--gold)}
+.wrap{max-width:760px;margin:auto}
+.card{max-width:620px;margin:18px auto;padding:24px;border:1px solid var(--line);background:var(--panel)}
+.card h3{color:var(--gold);font-size:23px;margin-bottom:8px}
+.stars{max-width:560px;margin:30px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.star{background:#1c1812;border:1px solid #5b4930;color:#e3c68d;padding:18px 5px;min-height:95px;font-size:30px}
+.star span{display:block;font-size:15px}
+#message{min-height:65px;color:var(--gold);font-size:22px;font-style:italic;margin:20px auto;max-width:540px}
+.quote{font-size:24px;font-style:italic;color:#dfc99f}
+.attribution{color:var(--gold);font-size:16px;margin-top:10px}
+.letter{max-width:650px;margin:auto;background:#e6d8bc;color:#302417;text-align:left;padding:clamp(22px,5vw,42px);font-size:20px;line-height:1.8;box-shadow:0 10px 35px #0006}
+.letter p{font-size:20px}
+.audio-note{color:var(--muted);font-size:16px;max-width:550px;margin:10px auto}
+audio{display:block;max-width:100%;margin:20px auto}
+footer{padding:45px 20px;color:var(--muted);font-style:italic}
+@media(max-width:480px){section{padding:60px 17px}.stars{gap:8px}.star{font-size:25px;padding:14px 3px}nav{gap:12px}nav a{font-size:14px}}
+</style>
+</head>
+<body>
+<section id="entrance">
+  <div class="crown">♛</div>
+  <p class="kicker">A private collection · December 18</p>
+  <h1>An Ode to Kasif</h1>
+  <p class="italic">A little universe dedicated to one extraordinary soul.</p>
+  <div class="rule">✦ ❧ ✦</div>
+  <p class="gold">For His Majesty</p>
+  <button class="btn" onclick="enterArchive()">Enter the archives</button>
+</section>
+
+<div id="site">
+<nav>
+  <a href="#exhibition">The Exhibition</a>
+  <a href="#universe">Our Universe</a>
+  <a href="#library">The Library</a>
+  <a href="#letter">A Letter</a>
+  <a href="#audio">A Voice Note</a>
+</nav>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Archive no. 001</p>
+    <h2>The Man Behind the Name</h2>
+    <div class="rule">✧</div>
+    <p>Some people leave impressions. Some leave stories. And then there are those who deserve an entire collection.</p>
+    <p class="gold italic" style="margin-top:18px">This one happens to be about you.</p>
+  </div>
+</section>
+
+<section id="exhibition">
+  <div class="wrap">
+    <p class="kicker">The exhibition</p>
+    <h2>The Museum of Kasif</h2>
+    <div class="card"><h3>Exhibit I — The Mind</h3><p>A mind that wanders through philosophy, literature and questions without easy answers.</p></div>
+    <div class="card"><h3>Exhibit II — The Reader</h3><p>A world of books, ideas and pages waiting to be explored.</p></div>
+    <div class="card"><h3>Exhibit III — The Individual</h3><p>Someone who cannot quite be described in a few lines. And perhaps that's the point.</p></div>
+    <p class="audio-note">These exhibits are placeholders. We'll replace them with your own observations about him.</p>
+  </div>
+</section>
+
+<section id="universe">
+  <div class="wrap">
+    <p class="kicker">A constellation of thoughts</p>
+    <h2>Our Little Universe</h2>
+    <p>Every star holds a little something for you. Choose one.</p>
+    <div class="stars">
+      <button class="star" onclick="showMessage(0)">✦<span>Star I</span></button>
+      <button class="star" onclick="showMessage(1)">✧<span>Star II</span></button>
+      <button class="star" onclick="showMessage(2)">✦<span>Star III</span></button>
+      <button class="star" onclick="showMessage(3)">✧<span>Star IV</span></button>
+      <button class="star" onclick="showMessage(4)">✦<span>Star V</span></button>
+      <button class="star" onclick="showMessage(5)">✧<span>Star VI</span></button>
+    </div>
+    <div id="message" aria-live="polite">A few little surprises are waiting here...</div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="wrap">
+    <p class="kicker">The literary collection</p>
+    <h2>From the Library</h2>
+    <div class="card"><p class="quote">“There is no greater agony than bearing an untold story inside you.”</p><p class="attribution">— Maya Angelou</p></div>
+    <div class="card"><p class="quote">“The mystery of human existence lies not in just staying alive, but in finding something to live for.”</p><p class="attribution">— Fyodor Dostoevsky</p></div>
+    <div class="card"><p class="quote">“You are your own best friend.”</p><p class="attribution">— A little reminder from me</p></div>
+    <p class="audio-note">We'll check the exact wording and choose quotes that feel meaningful to him before publishing.</p>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="wrap">
+    <p class="kicker">A personal document</p>
+    <h2>A Letter for You</h2>
+    <div class="letter">
+      <p><strong>My dearest Kasif,</strong></p><br>
+      <p>Today, I wanted to give you something a little different. Not just another birthday wish, but something you could return to whenever you feel like it.</p><br>
+      <p>There are so many things I could write about you, and perhaps one page will never be enough. But for now, I hope you know how much your existence means to me.</p><br>
+      <p>May this next chapter bring you beautiful discoveries, wonderful books, meaningful experiences and everything your heart hopes for.</p><br>
+      <p>Happy Birthday, Your Majesty.</p><br>
+      <p style="text-align:right"><em>With love, always.</em></p>
+    </div>
+    <p class="audio-note">This is a first draft. We'll write the final letter together in your own words.</p>
+  </div>
+</section>
+
+<section id="audio">
+  <div class="wrap">
+    <p class="kicker">A message beyond the written word</p>
+    <h2>When Words Become a Voice</h2>
+    <p>Some things deserve to be heard, not just read.</p>
+    <p class="audio-note">We'll add your recorded birthday message here before the website goes live.</p>
+    <audio controls>
+      <source src="birthday-message.mp3" type="audio/mpeg">
+      Your browser does not support audio playback.
+    </audio>
+    <p class="audio-note">The audio player will work once you upload your recording as <strong>birthday-message.mp3</strong> into the same repository as this page.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">The final archive</p>
+    <h2>To His Majesty</h2>
+    <div class="rule">✦</div>
+    <p>Of all the stories in this world, I'm glad our paths crossed in this one.</p>
+    <p class="gold italic" style="margin-top:18px">Happy Birthday, Kasif. Here's to another chapter of you.</p>
+  </div>
+</section>
+
+<footer>
+  Made with love, and entirely for you.<br>
+  <span class="gold">An Ode to Kasif · 18 December 2026</span>
+</footer>
+</div>
+
+<script>
+const messages = [
+  "A little reminder: your mind is one of the things I admire most about you.",
+  "If this were a library, I'd still choose to revisit the chapters about you.",
+  "I hope life surprises you with the kind of happiness you don't have to question.",
+  "Some people make ordinary days feel like stories worth keeping.",
+  "May you never run out of books to read, ideas to chase, or reasons to smile.",
+  "And if you ever forget how loved you are, consider this your reminder."
+];
+function enterArchive(){
+  document.getElementById('entrance').style.display='none';
+  document.getElementById('site').style.display='block';
+  window.scrollTo(0,0);
+}
+function showMessage(index){
+  document.getElementById('message').textContent=messages[index];
+}
+</script>
+</body>
+</html>
